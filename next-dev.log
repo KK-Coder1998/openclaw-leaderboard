@@ -1,0 +1,218 @@
+▲ Next.js 16.1.6 (Turbopack)
+- Local:         http://localhost:3001
+- Network:       http://100.81.21.140:3001
+- Environments: .env
+
+✓ Starting...
+✓ Ready in 601ms
+ POST /api/instances 200 in 293ms (compile: 219ms, render: 74ms)
+ GET /api/instances 200 in 20ms (compile: 4ms, render: 16ms)
+Error [PrismaClientKnownRequestError]: 
+Invalid `prisma.testQuestion.create()` invocation in
+/private/tmp/openclaw-leaderboard/.next/dev/server/chunks/[root-of-the-server]__336ecd1e._.js:345:52
+
+  342 async function POST(request) {
+  343     try {
+  344         const body = await request.json();
+→ 345         const question = await prisma.testQuestion.create(
+The table `main.TestQuestion` does not exist in the current database.
+    at <unknown> (app/api/questions/route.ts:43:48)
+    at async POST (app/api/questions/route.ts:43:22)
+  41 |   try {
+  42 |     const body = await request.json()
+> 43 |     const question = await prisma.testQuestion.create({
+     |                                                ^
+  44 |       data: {
+  45 |         question: body.question,
+  46 |         expectedAnswer: body.expectedAnswer, {
+  code: 'P2021',
+  meta: [Object],
+  clientVersion: '7.4.2'
+}
+ POST /api/questions 500 in 302ms (compile: 158ms, render: 144ms)
+Error [PrismaClientKnownRequestError]: 
+Invalid `prisma.testQuestion.create()` invocation in
+/private/tmp/openclaw-leaderboard/.next/dev/server/chunks/[root-of-the-server]__336ecd1e._.js:345:52
+
+  342 async function POST(request) {
+  343     try {
+  344         const body = await request.json();
+→ 345         const question = await prisma.testQuestion.create(
+The table `main.TestQuestion` does not exist in the current database.
+    at <unknown> (app/api/questions/route.ts:43:48)
+    at async POST (app/api/questions/route.ts:43:22)
+  41 |   try {
+  42 |     const body = await request.json()
+> 43 |     const question = await prisma.testQuestion.create({
+     |                                                ^
+  44 |       data: {
+  45 |         question: body.question,
+  46 |         expectedAnswer: body.expectedAnswer, {
+  code: 'P2021',
+  meta: [Object],
+  clientVersion: '7.4.2'
+}
+ POST /api/questions 500 in 73ms (compile: 3ms, render: 70ms)
+Error [PrismaClientKnownRequestError]: 
+Invalid `prisma.testQuestion.create()` invocation in
+/private/tmp/openclaw-leaderboard/.next/dev/server/chunks/[root-of-the-server]__336ecd1e._.js:345:52
+
+  342 async function POST(request) {
+  343     try {
+  344         const body = await request.json();
+→ 345         const question = await prisma.testQuestion.create(
+The table `main.TestQuestion` does not exist in the current database.
+    at <unknown> (app/api/questions/route.ts:43:48)
+    at async POST (app/api/questions/route.ts:43:22)
+  41 |   try {
+  42 |     const body = await request.json()
+> 43 |     const question = await prisma.testQuestion.create({
+     |                                                ^
+  44 |       data: {
+  45 |         question: body.question,
+  46 |         expectedAnswer: body.expectedAnswer, {
+  code: 'P2021',
+  meta: [Object],
+  clientVersion: '7.4.2'
+}
+ POST /api/questions 500 in 89ms (compile: 3ms, render: 86ms)
+Error [PrismaClientKnownRequestError]: 
+Invalid `prisma.testQuestion.create()` invocation in
+/private/tmp/openclaw-leaderboard/.next/dev/server/chunks/[root-of-the-server]__336ecd1e._.js:345:52
+
+  342 async function POST(request) {
+  343     try {
+  344         const body = await request.json();
+→ 345         const question = await prisma.testQuestion.create(
+The table `main.TestQuestion` does not exist in the current database.
+    at <unknown> (app/api/questions/route.ts:43:48)
+    at async POST (app/api/questions/route.ts:43:22)
+  41 |   try {
+  42 |     const body = await request.json()
+> 43 |     const question = await prisma.testQuestion.create({
+     |                                                ^
+  44 |       data: {
+  45 |         question: body.question,
+  46 |         expectedAnswer: body.expectedAnswer, {
+  code: 'P2021',
+  meta: [Object],
+  clientVersion: '7.4.2'
+}
+ POST /api/questions 500 in 75ms (compile: 6ms, render: 69ms)
+Error [PrismaClientKnownRequestError]: 
+Invalid `prisma.testQuestion.create()` invocation in
+/private/tmp/openclaw-leaderboard/.next/dev/server/chunks/[root-of-the-server]__336ecd1e._.js:345:52
+
+  342 async function POST(request) {
+  343     try {
+  344         const body = await request.json();
+→ 345         const question = await prisma.testQuestion.create(
+The table `main.TestQuestion` does not exist in the current database.
+    at <unknown> (app/api/questions/route.ts:43:48)
+    at async POST (app/api/questions/route.ts:43:22)
+  41 |   try {
+  42 |     const body = await request.json()
+> 43 |     const question = await prisma.testQuestion.create({
+     |                                                ^
+  44 |       data: {
+  45 |         question: body.question,
+  46 |         expectedAnswer: body.expectedAnswer, {
+  code: 'P2021',
+  meta: [Object],
+  clientVersion: '7.4.2'
+}
+ POST /api/questions 500 in 103ms (compile: 5ms, render: 98ms)
+Error [PrismaClientKnownRequestError]: 
+Invalid `prisma.openClawInstance.create()` invocation in
+/private/tmp/openclaw-leaderboard/.next/dev/server/chunks/[root-of-the-server]__eeb49910._.js:335:56
+
+  332 try {
+  333     const body = await request.json();
+  334     // Initial scores are 0 until testing completes
+→ 335     const instance = await prisma.openClawInstance.create(
+The column `webhookUrl` does not exist in the current database.
+    at <unknown> (app/api/instances/route.ts:26:52)
+    at async POST (app/api/instances/route.ts:26:22)
+  24 |     
+  25 |     // Initial scores are 0 until testing completes
+> 26 |     const instance = await prisma.openClawInstance.create({
+     |                                                    ^
+  27 |       data: {
+  28 |         name: body.name,
+  29 |         owner: body.owner, {
+  code: 'P2022',
+  meta: [Object],
+  clientVersion: '7.4.2'
+}
+ POST /api/instances 500 in 187ms (compile: 64ms, render: 123ms)
+ GET / 200 in 476ms (compile: 409ms, render: 67ms)
+Error [PrismaClientKnownRequestError]: 
+Invalid `prisma.openClawInstance.findMany()` invocation in
+/private/tmp/openclaw-leaderboard/.next/dev/server/chunks/[root-of-the-server]__eeb49910._.js:316:57
+
+  313 });
+  314 async function GET() {
+  315     try {
+→ 316         const instances = await prisma.openClawInstance.findMany(
+The column `main.OpenClawInstance.webhookUrl` does not exist in the current database.
+    at <unknown> (app/api/instances/route.ts:11:53)
+    at async GET (app/api/instances/route.ts:11:23)
+   9 | export async function GET() {
+  10 |   try {
+> 11 |     const instances = await prisma.openClawInstance.findMany({
+     |                                                     ^
+  12 |       orderBy: { overallScore: 'desc' },
+  13 |     })
+  14 |     return NextResponse.json(instances) {
+  code: 'P2022',
+  meta: [Object],
+  clientVersion: '7.4.2'
+}
+ GET /api/instances 500 in 77ms (compile: 1976µs, render: 75ms)
+Error [PrismaClientKnownRequestError]: 
+Invalid `prisma.openClawInstance.findMany()` invocation in
+/private/tmp/openclaw-leaderboard/.next/dev/server/chunks/[root-of-the-server]__eeb49910._.js:316:57
+
+  313 });
+  314 async function GET() {
+  315     try {
+→ 316         const instances = await prisma.openClawInstance.findMany(
+The column `main.OpenClawInstance.webhookUrl` does not exist in the current database.
+    at <unknown> (app/api/instances/route.ts:11:53)
+    at async GET (app/api/instances/route.ts:11:23)
+   9 | export async function GET() {
+  10 |   try {
+> 11 |     const instances = await prisma.openClawInstance.findMany({
+     |                                                     ^
+  12 |       orderBy: { overallScore: 'desc' },
+  13 |     })
+  14 |     return NextResponse.json(instances) {
+  code: 'P2022',
+  meta: [Object],
+  clientVersion: '7.4.2'
+}
+ GET /api/instances 500 in 204ms (compile: 74ms, render: 130ms)
+Error [PrismaClientKnownRequestError]: 
+Invalid `prisma.openClawInstance.findMany()` invocation in
+/private/tmp/openclaw-leaderboard/.next/dev/server/chunks/[root-of-the-server]__eeb49910._.js:316:57
+
+  313 });
+  314 async function GET() {
+  315     try {
+→ 316         const instances = await prisma.openClawInstance.findMany(
+The column `main.OpenClawInstance.webhookUrl` does not exist in the current database.
+    at <unknown> (app/api/instances/route.ts:11:53)
+    at async GET (app/api/instances/route.ts:11:23)
+   9 | export async function GET() {
+  10 |   try {
+> 11 |     const instances = await prisma.openClawInstance.findMany({
+     |                                                     ^
+  12 |       orderBy: { overallScore: 'desc' },
+  13 |     })
+  14 |     return NextResponse.json(instances) {
+  code: 'P2022',
+  meta: [Object],
+  clientVersion: '7.4.2'
+}
+ GET /api/instances 500 in 117ms (compile: 5ms, render: 112ms)
+[?25h

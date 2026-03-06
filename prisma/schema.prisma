@@ -1,0 +1,51 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client"
+  output   = "../app/generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model OpenClawInstance {
+  id                String   @id @default(cuid())
+  name              String   // Instance name
+  owner             String   // Owner name
+  model             String   // AI model used (e.g., doubao-seed-2-0-lite, claude-opus-4-5, etc.)
+  description       String?
+  
+  // Webhook endpoint for receiving test questions
+  webhookUrl        String   // Test callback URL
+  
+  // Multi-dimensional scores (0-10)
+  configReliability Float    // Configuration reliability - how complete/skillful is your OpenClaw instance (self-report, verified by tests)
+  replyReliability  Float    // Reply quality - based on answer correctness in benchmark tests
+  speed             Float    // Running speed - average response time converted to 0-10 (faster = higher score)
+  
+  // Computed overall score
+  overallScore      Float
+  
+  // Optional: Instance URL
+  url               String?
+  
+  // Test status
+  testsCompleted    Int      @default(0)
+  testsTotal        Int      @default(0)
+  
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+}
+
+// Test questions for benchmarking
+model TestQuestion {
+  id                String   @id @default(cuid())
+  question          String   // The question text
+  expectedAnswer    String?  // Expected answer / keywords for validation
+  category          String   // Category: logic, knowledge, coding, etc.
+  difficulty        Int      // 1-5
+  isActive          Boolean  @default(true)
+  createdAt         DateTime @default(now())
+}
